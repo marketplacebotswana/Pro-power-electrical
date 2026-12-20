@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pro Power Electrical (Pty) Ltd | Certified Electrical Services in Kgatleng, Botswana</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Custom Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            slatebrand: {
+              950: '#090D16',
+              900: '#0F172A',
+              800: '#1E293B',
+            },
+            volt: {
+              400: '#FACC15', // Electric yellow/gold
+              500: '#EAB308',
+              600: '#CA8A04',
+            },
+            whatsapp: {
+              500: '#10B981',
+              600: '#059669',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800 antialiased selection:bg-yellow-200 selection:text-slatebrand-900">
+
+  <!-- Concept Preview Banner -->
+  <div class="bg-slatebrand-950 text-slate-300 text-xs py-2 px-4 text-center border-b border-slate-800">
+    <span>⚡ <strong>Concept Preview:</strong> 1-page website mockup for <strong>Pro Power Electrical (Pty) Ltd</strong> &bull; All copy, services &amp; WhatsApp number can be customized.</span>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-2.5 group">
+          <div class="w-10 h-10 rounded-xl bg-slatebrand-900 text-volt-400 flex items-center justify-center shadow-sm group-hover:bg-slatebrand-800 transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+          </div>
+          <div class="flex flex-col leading-tight">
+            <span class="text-base sm:text-lg font-extrabold tracking-tight text-slatebrand-900">Pro Power Electrical</span>
+            <span class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">(Pty) Ltd &bull; Kgatleng</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+          <a href="#services" class="hover:text-slatebrand-900 transition-colors">Services</a>
+          <a href="#why-us" class="hover:text-slatebrand-900 transition-colors">Safety &amp; Trust</a>
+          <a href="#reviews" class="hover:text-slatebrand-900 transition-colors">Reviews</a>
+          <a href="#contact" class="hover:text-slatebrand-900 transition-colors">Get a Quote</a>
+        </nav>
+
+        <!-- Action CTA + Mobile Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="https://wa.me/26770000000?text=Dumela%20Pro%20Power%20Electrical%2C%20I%20would%20like%20to%20request%20an%20electrical%20quote."
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 bg-whatsapp-500 hover:bg-whatsapp-600 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition-all active:scale-95">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.101.824z"/>
+            </svg>
+            <span class="hidden sm:inline">WhatsApp Quote</span>
+            <span class="sm:hidden">WhatsApp</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu"
+                  class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-slate-100 space-y-1">
+        <a href="#services" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-100">Services</a>
+        <a href="#why-us" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-100">Safety &amp; Trust</a>
+        <a href="#reviews" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-100">Reviews</a>
+        <a href="#contact" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-100">Get a Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative bg-slatebrand-900 text-white overflow-hidden">
+    <!-- Subtle Grid & Glow -->
+    <div class="absolute inset-0 opacity-10 pointer-events-none"
+         style="background-image: radial-gradient(#FACC15 1px, transparent 1px); background-size: 32px 32px;"></div>
+    <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-volt-400/15 blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-whatsapp-500/15 blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 lg:py-28">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <!-- Rating Trust Pill -->
+          <div class="inline-flex items-center gap-2.5 bg-white/10 border border-white/15 backdrop-blur-sm px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-slate-100">
+            <span class="text-volt-400 font-bold">★ 4.8/5</span>
+            <span class="text-slate-400">|</span>
+            <span>Top-Rated Electrical Contractor &bull; Kgatleng District</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+            Safe, Certified Electrical Work Across <span class="text-volt-400">Kgatleng &amp; Beyond.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            From residential wiring and DB board upgrades to urgent fault-finding and backup power installations, Pro Power Electrical (Pty) Ltd delivers reliable workmanship with upfront quotes.
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#contact"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-volt-400 hover:bg-volt-500 text-slatebrand-950 font-extrabold px-7 py-3.5 rounded-xl shadow-lg shadow-yellow-500/20 transition-all active:scale-95">
+              Request a Free Quote
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/26770000000?text=Dumela%20Pro%20Power%20Electrical%2C%20I%20need%20an%20electrician%20for%20a%20quote%20or%20fault%20inspection."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-whatsapp-500 hover:bg-whatsapp-600 text-white font-semibold px-7 py-3.5 rounded-xl shadow-lg transition-all active:scale-95">
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Quick-Highlights Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-2xl">
+            <div class="flex items-center justify-between border-b border-white/10 pb-5 mb-5">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-volt-400 font-bold">Customer Rating</p>
+                <div class="flex items-baseline gap-2 mt-1">
+                  <span class="text-4xl font-extrabold text-white">4.8</span>
+                  <span class="text-slate-300 text-sm">/ 5.0 (5 reviews)</span>
+                </div>
+              </div>
+              <div class="w-12 h-12 rounded-xl bg-volt-400/20 text-volt-400 flex items-center justify-center">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                </svg>
+              </div>
+            </div>
+
+            <ul class="space-y-4 text-sm text-slate-200">
+              <li class="flex items-start gap-3">
+                <span class="text-volt-400 mt-0.5 font-bold">✓</span>
+                <span><strong>Service Area:</strong> Mochudi, Bokaa, Oodi, Rasesa, Phakalane &amp; Greater Gaborone.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-volt-400 mt-0.5 font-bold">✓</span>
+                <span><strong>Residential &amp; Commercial:</strong> Houses, shops, warehouses, and offices.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-volt-400 mt-0.5 font-bold">✓</span>
+                <span><strong>Upfront Estimates:</strong> Clear breakdown of labor and materials before work starts.</span>
+              </li>
+            </ul>
+
+            <a href="#contact" class="mt-6 block w-full text-center bg-white text-slatebrand-900 hover:bg-slate-100 font-bold text-sm py-3 rounded-xl transition-colors">
+              Book an Inspection
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <span class="text-xs font-bold uppercase tracking-widest text-volt-600">Electrical Services</span>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-slatebrand-900 tracking-tight">Reliable Power Solutions</h2>
+        <p class="mt-3 text-slate-600 text-base sm:text-lg">
+          Professional electrical installations, troubleshooting, and upgrades built to last.
+        </p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Service 1 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-md transition-all">
+          <div class="w-12 h-12 rounded-xl bg-slatebrand-900 text-volt-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slatebrand-900">House &amp; Commercial Wiring</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Complete new-build wiring, extensions, lighting points, plug installations, and neat conduit routing.
+          </p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-md transition-all">
+          <div class="w-12 h-12 rounded-xl bg-slatebrand-900 text-volt-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slatebrand-900">Fault Finding &amp; Repairs</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Fast diagnosis of tripping breakers, earth leakage faults, short circuits, and power outages.
+          </p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-md transition-all">
+          <div class="w-12 h-12 rounded-xl bg-slatebrand-900 text-volt-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slatebrand-900">DB Boards &amp; Upgrades</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Distribution board replacements, surge protection, earthing improvements, and neat labeling.
+          </p>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-md transition-all">
+          <div class="w-12 h-12 rounded-xl bg-slatebrand-900 text-volt-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slatebrand-900">Solar &amp; Backup Power</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Inverter, battery backup, and generator changeover switch installations to keep your essentials running.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Safety & Trust Section -->
+  <section id="why-us" class="py-16 md:py-24 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-xs font-bold uppercase tracking-widest text-volt-600">Why Choose Us</span>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-slatebrand-900 tracking-tight">Safety First. No Shortcuts.</h2>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm text-center">
+          <div class="text-4xl font-extrabold text-slatebrand-900">4.8<span class="text-volt-500">/5</span></div>
+          <div class="mt-2 text-volt-400 text-lg">★★★★★</div>
+          <h3 class="mt-3 text-lg font-bold text-slatebrand-900">Proven Local Reputation</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Trusted by homeowners and businesses in Kgatleng District for neat, dependable electrical work.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm text-center">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-slatebrand-900 text-volt-400 flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h3 class="mt-4 text-lg font-bold text-slatebrand-900">Compliant Installations</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Every circuit is properly tested for safety, earthing, and load protection before handover.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm text-center">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-whatsapp-500/10 text-whatsapp-600 flex items-center justify-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h3 class="mt-4 text-lg font-bold text-slatebrand-900">Fast Turnaround</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Send a quick photo of your DB board or fault on WhatsApp for a fast estimate and scheduling.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Reviews Section -->
+  <section id="reviews" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-volt-600">Client Feedback</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-slatebrand-900 tracking-tight">What Customers Say</h2>
+        </div>
+        <p class="text-xs text-slate-500 italic">Sample layout — ready for verified Google review quotes.</p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="text-volt-400 text-sm">★★★★★</div>
+            <p class="mt-4 text-slate-700 text-sm leading-relaxed">
+              "Fast diagnosis when our main breaker kept tripping. Explained the issue clearly, replaced the faulty unit, and tested everything thoroughly."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200">
+            <div class="font-bold text-slatebrand-900 text-sm">Tshepo M.</div>
+            <div class="text-xs text-slate-500">Mochudi &bull; Residential Client</div>
+          </div>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="text-volt-400 text-sm">★★★★★</div>
+            <p class="mt-4 text-slate-700 text-sm leading-relaxed">
+              "Very neat wiring job for our new shop extension. Quoted upfront with no hidden charges and finished right on schedule."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200">
+            <div class="font-bold text-slatebrand-900 text-sm">Gofaone K.</div>
+            <div class="text-xs text-slate-500">Bokaa &bull; Business Owner</div>
+          </div>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="text-volt-400 text-sm">★★★★★</div>
+            <p class="mt-4 text-slate-700 text-sm leading-relaxed">
+              "Reliable and safety-conscious team. They installed our inverter changeover switch cleanly and showed us how everything operates."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200">
+            <div class="font-bold text-slatebrand-900 text-sm">Mpho R.</div>
+            <div class="text-xs text-slate-500">Oodi &bull; Homeowner</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Quote Request Section -->
+  <section id="contact" class="py-16 md:py-24 bg-slatebrand-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-5">
+          <span class="text-xs font-bold uppercase tracking-widest text-volt-400">Request a Quote</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">Need an Electrician?</h2>
+          <p class="mt-4 text-slate-300 leading-relaxed">
+            Tell us about your electrical job or fault below. After submitting, your details will be formatted into a ready-to-send WhatsApp message for our fastest response.
+          </p>
+
+          <div class="mt-8 space-y-4 text-sm text-slate-300">
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-volt-400">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <span>Kgatleng District &amp; Greater Gaborone, Botswana</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-volt-400">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <span>Mon–Sat: 07:30 – 17:30 (Emergency Call-Outs Available)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="bg-white text-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+            <form id="quote-form" class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="name" class="block text-sm font-semibold text-slatebrand-900 mb-1.5">Full Name *</label>
+                  <input type="text" id="name" required placeholder="e.g., Kabelo Modise"
+                         class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-slatebrand-900 focus:ring-2 focus:ring-slatebrand-900/10 outline-none text-sm" />
+                </div>
+                <div>
+                  <label for="phone" class="block text-sm font-semibold text-slatebrand-900 mb-1.5">Phone / WhatsApp *</label>
+                  <input type="tel" id="phone" required placeholder="+267 7X XXX XXX"
+                         class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-slatebrand-900 focus:ring-2 focus:ring-slatebrand-900/10 outline-none text-sm" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="service" class="block text-sm font-semibold text-slatebrand-900 mb-1.5">Service Needed *</label>
+                  <select id="service" required
+                          class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white focus:border-slatebrand-900 focus:ring-2 focus:ring-slatebrand-900/10 outline-none text-sm">
+                    <option value="">Select a service...</option>
+                    <option value="House / Commercial Wiring">House / Commercial Wiring</option>
+                    <option value="Fault Finding & Repairs">Fault Finding &amp; Repairs</option>
+                    <option value="DB Board Upgrade / Installation">DB Board Upgrade / Installation</option>
+                    <option value="Solar / Inverter / Backup Power">Solar / Inverter / Backup Power</option>
+                    <option value="Other Electrical Inquiry">Other Electrical Inquiry</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="location" class="block text-sm font-semibold text-slatebrand-900 mb-1.5">Location / Area *</label>
+                  <input type="text" id="location" required placeholder="e.g., Mochudi, Bokaa, Phakalane"
+                         class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-slatebrand-900 focus:ring-2 focus:ring-slatebrand-900/10 outline-none text-sm" />
+                </div>
+              </div>
+
+              <div>
+                <label for="message" class="block text-sm font-semibold text-slatebrand-900 mb-1.5">Job Details</label>
+                <textarea id="message" rows="3" placeholder="Briefly describe what you need (e.g., tripping earth leakage, new DB board, inverter install)..."
+                          class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-slatebrand-900 focus:ring-2 focus:ring-slatebrand-900/10 outline-none text-sm"></textarea>
+              </div>
+
+              <button type="submit"
+                      class="w-full bg-slatebrand-900 hover:bg-slatebrand-800 text-volt-400 font-bold py-3.5 px-6 rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
+                Prepare WhatsApp Quote Request
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                </svg>
+              </button>
+            </form>
+
+            <!-- Confirmation State -->
+            <div id="confirmation-box" class="hidden text-center py-6 space-y-5">
+              <div class="w-14 h-14 mx-auto rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-2xl font-extrabold text-slatebrand-900">Quote Request Ready!</h3>
+                <p id="confirmation-summary" class="mt-2 text-sm text-slate-600 max-w-md mx-auto"></p>
+              </div>
+              <div class="flex flex-col sm:flex-row gap-3 justify-center pt-2">
+                <a id="whatsapp-send-btn" href="#" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center gap-2 bg-whatsapp-500 hover:bg-whatsapp-600 text-white font-semibold px-6 py-3 rounded-xl shadow transition">
+                  Send Straight to WhatsApp
+                </a>
+                <button id="reset-form-btn" type="button"
+                        class="inline-flex items-center justify-center px-6 py-3 rounded-xl border border-slate-300 text-slate-700 font-semibold hover:bg-slate-50 transition">
+                  Edit / New Request
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slatebrand-950 text-slate-400 py-10 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm">
+      <div class="text-center md:text-left">
+        <span class="font-bold text-white">Pro Power Electrical (Pty) Ltd</span> &bull; Kgatleng District, Botswana
+        <p class="text-xs text-slate-500 mt-1">Licensed Electrical Services &bull; Residential &amp; Commercial</p>
+      </div>
+      <div class="text-xs text-slate-500 text-center md:text-right">
+        &copy; <span id="current-year"></span> Pro Power Electrical (Pty) Ltd. Preview mockup.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Quote Form -> Pre-filled WhatsApp Link
+    const quoteForm = document.getElementById('quote-form');
+    const confirmationBox = document.getElementById('confirmation-box');
+    const confirmationSummary = document.getElementById('confirmation-summary');
+    const whatsappSendBtn = document.getElementById('whatsapp-send-btn');
+    const resetFormBtn = document.getElementById('reset-form-btn');
+
+    // Placeholder number — replace with Pro Power Electrical's real WhatsApp number
+    const BUSINESS_WHATSAPP = '26770000000';
+
+    quoteForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const location = document.getElementById('location').value.trim();
+      const message = document.getElementById('message').value.trim() || 'No extra details provided.';
+
+      confirmationSummary.textContent = `Thanks, ${name}. Your inquiry for "${service}" in ${location} is ready to send to Pro Power Electrical on WhatsApp.`;
+
+      const waText = [
+        `Dumela Pro Power Electrical, I'd like to request a quote:`,
+        `• Name: ${name}`,
+        `• Phone: ${phone}`,
+        `• Service: ${service}`,
+        `• Location: ${location}`,
+        `• Details: ${message}`
+      ].join('\n');
+
+      whatsappSendBtn.href = `https://wa.me/${BUSINESS_WHATSAPP}?text=${encodeURIComponent(waText)}`;
+      quoteForm.classList.add('hidden');
+      confirmationBox.classList.remove('hidden');
+    });
+
+    resetFormBtn.addEventListener('click', () => {
+      quoteForm.reset();
+      confirmationBox.classList.add('hidden');
+      quoteForm.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
